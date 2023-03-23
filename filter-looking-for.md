@@ -1,4 +1,4 @@
-
+```js
 pass_btn = document.getElementsByClassName("dt-action-buttons-button pass")[0];
 like_btn = document.getElementsByClassName("dt-action-buttons-button like")[0];
 
@@ -19,3 +19,4 @@ if (!looking_for.includes("filter")) {
 }
 like_btn.onclick = filter_hook;
 pass_btn.onclick = filter_hook;
+```
